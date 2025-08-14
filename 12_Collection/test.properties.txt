@@ -1,0 +1,5 @@
+#properties
+#Fri Dec 20 12:29:27 KST 2024
+Set=helloWorld
+List=ArrayList
+Map=Properties
