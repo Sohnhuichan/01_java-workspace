@@ -240,7 +240,7 @@ public class A_Array {
 		for (int i = 0; i < arr.length; i++) {
 			System.out.print("좋아하는 과일명 입력 : ");
 			arr[i] = sc.nextLine();
-		}
+		}					
 
 		// 3. 반복문을 활용해서 0~마지막 인덱스 까지 담긴 값 출력
 		for (int i = 0; i < arr.length; i++) {

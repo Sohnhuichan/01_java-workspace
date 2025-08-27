@@ -1,11 +1,14 @@
 package com.kh.chap05_constructor.model.vo;
 
 public class User {
+		
+	    // 클래스 필드부 멤버부 변수 선언
 		private String userId;
 		private String userPwd;
 		private String userName;
 		private int age;
 		private char gender;
+		
 		
 		
 		/*

@@ -36,6 +36,7 @@ public class ConstructorRun {
 			System.out.println(u2.getUserId());
 			
 			
+			
 			// 3. 매개변수 5개짜리 생성자를 객체 생성
 			// 출력
 			User u3 = new User("Jumong", "ilguk","송일국",27,'남');

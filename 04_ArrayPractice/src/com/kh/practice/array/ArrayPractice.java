@@ -60,7 +60,7 @@ public class ArrayPractice {
 		char ch = sc.nextLine().charAt(0);
 
 		char[] arr = new char[str.length()];
-
+		
 		int count = 0;
 		System.out.print(str + "에 " + ch + "가 존재하는 위치(인덱스) : ");
 		for (int i = 0; i < str.length(); i++) {
@@ -170,13 +170,13 @@ public class ArrayPractice {
 		Scanner sc = new Scanner(System.in);
 		System.out.print("주민등록번호(-포함) : ");
 		String orginId = sc.nextLine();
-
+		
 		char[] orginIdArr = new char[orginId.length()];
 		char[] copyIdArr = new char[orginId.length()];
-
-		for (int i = 0; i < orginId.length(); i++) {
-			orginIdArr[i] = orginId.charAt(i);
-			// System.out.print(orginIdArr[i]);
+														
+		for (int i = 0; i < orginId.length(); i++) {			
+			orginIdArr[i] = orginId.charAt(i);						
+			// System.out.print(orginIdArr[i]);				
 
 			copyIdArr[i] = orginIdArr[i];
 

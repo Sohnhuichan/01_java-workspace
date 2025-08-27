@@ -9,7 +9,7 @@ public class LoopPractice {
 		Scanner sc = new Scanner(System.in);
 
 		System.out.print("1이상의 숫자를 입력하세요. : ");
-
+														
 		int num = sc.nextInt();
 		if (num > 0) {
 			for (int i = 1; i <= num; i++) {

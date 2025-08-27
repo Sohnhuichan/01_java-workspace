@@ -6,7 +6,7 @@ import com.kh.priactice.student.controller.StudentController;
 public class StudentMenu {
 
 	private StudentController ssm = new StudentController();
-
+	
 	public StudentMenu() {
 		Student[] sArr = ssm.printStudent();
 		System.out.println("============학생 정보 출력============");
